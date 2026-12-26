@@ -1,0 +1,4 @@
+{"id":"./","name":"Pagar Kampung","short_name":"Pagar Kampung","description":"Sesatkan hantu sebelum sampai rumah.","lang":"ms",
+ "start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#0b0f18","theme_color":"#0b0f18","categories":["games"],
+ "icons":[{"src":"ikon-192.png","sizes":"192x192","type":"image/png"},{"src":"ikon-512.png","sizes":"512x512","type":"image/png"},
+          {"src":"ikon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
