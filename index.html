@@ -1929,7 +1929,8 @@ window.__3d = { kam, modelHantu, modelTangkal, HANTU3, RUPA_TANGKAL, info: () =>
 </script>
 <script>
 // butang pasang ke telefon (versi web-app sahaja, bukan itch.io)
-(()=>{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+(()=>{const n=document.createElement('p');n.textContent='Game ini kira lawatan secara tanpa nama (tiada cookie).';n.style.cssText='font-size:11px;opacity:.6;margin:6px 0;text-align:center';document.querySelector('#muka .oleh').after(n);
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
   if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
   const b=document.createElement('button');b.id='mPasang';b.textContent='Pasang di telefon';b.hidden=true;
   document.getElementById('mBaru').after(b);
@@ -1940,5 +1941,6 @@ window.__3d = { kam, modelHantu, modelTangkal, HANTU3, RUPA_TANGKAL, info: () =>
   b.onclick=()=>{if(tanya){tanya.prompt();tanya=null;b.hidden=true;}else if(ios)b.textContent='Safari: Kongsi → Tambah ke Skrin Utama';};
 })();
 </script>
+<script data-goatcounter="https://boatismgames.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
